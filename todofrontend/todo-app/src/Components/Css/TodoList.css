@@ -1,0 +1,21 @@
+.todoList{
+display:flex;
+justify-content: space-between;
+padding:16px;
+align-items: center;
+}
+
+.todoList-container{
+display: flex;
+}
+.todoList-text{
+    padding-left: 16px;
+    color: #404040;
+    font-size: 22px;
+}
+
+.todoList-cross-icon{
+    cursor: pointer;
+    padding-right: 25px;
+    
+}
